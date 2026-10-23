@@ -129,6 +129,11 @@ const utilityLinks = [
     url: "https://www.serverhunter.com/",
   },
   {
+    titleKey: msg("RESOURCES.UTILITY_LINKS.VPSHOSTREVIEW.TITLE"),
+    descriptionKey: msg("RESOURCES.UTILITY_LINKS.VPSHOSTREVIEW.DESCRIPTION"),
+    url: "https://vpshostreview.com/",
+  },
+  {
     titleKey: msg("RESOURCES.UTILITY_LINKS.MAS_GENUINE_ISO.TITLE"),
     descriptionKey: msg("RESOURCES.UTILITY_LINKS.MAS_GENUINE_ISO.DESCRIPTION"),
     url: "https://massgrave.dev/genuine-installation-media",
