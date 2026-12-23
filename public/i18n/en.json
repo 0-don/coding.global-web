@@ -524,6 +524,10 @@
         "TITLE": "ServerHunter",
         "DESCRIPTION": "Find cheap VPS and server deals"
       },
+      "VPSHOSTREVIEW": {
+        "TITLE": "VPS Host Review",
+        "DESCRIPTION": "Independent customer reviews and comparisons of VPS providers"
+      },
       "MAS_GENUINE_ISO": {
         "TITLE": "MAS Genuine ISO",
         "DESCRIPTION": "Genuine Windows installation media"
